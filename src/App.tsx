@@ -1,4 +1,4 @@
-import { HashRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { Layout } from "@/components/Layout";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import { Home } from "@/pages/Home";
@@ -15,7 +15,7 @@ import { SiteContentProvider } from "@/context/SiteContent";
 export default function App() {
   return (
     <SiteContentProvider>
-      <HashRouter>
+      <Router>
         <ScrollToTop />
         <Routes>
           <Route path="/" element={<Layout />}>
@@ -31,7 +31,7 @@ export default function App() {
             <Route path="admin-preview" element={<AdminPreview />} />
           </Route>
         </Routes>
-      </HashRouter>
+      </Router>
     </SiteContentProvider>
   );
 }
